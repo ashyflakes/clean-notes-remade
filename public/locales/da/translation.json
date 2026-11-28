@@ -1,0 +1,49 @@
+{
+	"landing-title": "Noter | Velkommen",
+	"notes-title": "Noter | Opret",
+	"notfound-title": "Noter | 404",
+
+	"nav-logo": "Noter",
+
+	"landing-hero_title": "Rene noter, der er nemme at bruge.",
+	"landing-hero_desc-line1": "en enkel og ren notehjemmeside,",
+	"landing-hero_desc-line2": "som du kan bruge til alle dine behov.",
+	"landing-hero-btn": "Opret noter",
+
+	"landing-nav-link": "Noter",
+
+	"notes-add-btn": "Tilføj en note",
+
+	"modal-title-edit": "Rediger",
+	"modal-title-add": "Tilføj",
+	"modal-title-note": "en note",
+
+	"modal-form_title-input--label": "Titel",
+	"modal-form_content-input--label": "Indhold",
+	"modal-form_tags-input--label": "Tags",
+
+	"modal-form_title-input--placeholder": "Titel...",
+	"modal-form_contet-input--placeholder": "Indhold...",
+	"modal-form_tags-input--placeholder": "Tags...",
+
+	"modal-cancel": "Annuller",
+	"modal-save": "Gem",
+
+	"theme_light": "Lys",
+	"theme_dark": "Mørk",
+
+	"empty-state_title": "Ingen noter endnu",
+	"empty-state_desc": "Opret en ny note for at komme i gang!",
+	"empty-state_btn": "Tilføj din første note",
+
+	"modal-close--aria-label": "Luk",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "ups, siden, du leder efter, er nede eller findes ikke!",
+	"not-found-description-line2": "prøv at genindlæse siden, eller gå til hovedsiden.",
+
+	"not-found-link": "Hovedside",
+
+	"search-bar--placeholder": "Søg...",
+	"search-bar--not-found": "Ingen resultater fundet for din søgning:"
+}

@@ -1,0 +1,44 @@
+.landing-hero__cta-buttons {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+	margin-top: var(--spacing-big);
+
+	gap: var(--spacing-regular);
+
+	.landing-hero__notes-link {
+		display: inline-flex;
+		justify-content: center;
+		align-items: center;
+		text-align: left;
+
+		padding: var(--spacing-regular) var(--spacing-medium);
+		gap: var(--spacing-small);
+
+		font-size: var(--font-medium);
+		font-weight: 600;
+
+		background-color: var(--accent);
+		color: var(--text-white);
+
+		box-shadow: 0 0 18px 0 rgba(0, 0, 0, .05);
+		transition:
+				.2s ease transform,
+				.2s ease background-color;
+
+		&:hover {
+			background-color: var(--accent-hover);
+		}
+		&:active {
+			background-color: var(--accent-active);
+			transform: translateY(var(--downward-small));
+		}
+
+		@supports (corner-shape: squircle) {
+			corner-shape: squircle;
+			border-radius: var(--corner-smoothest);
+		}
+	}
+}

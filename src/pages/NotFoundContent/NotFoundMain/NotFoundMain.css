@@ -1,0 +1,13 @@
+.not-found__main {
+	display: flex;
+	flex-direction: column;
+
+	.not-found__content {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+
+		min-height: 85dvh;
+	}
+}

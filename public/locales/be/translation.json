@@ -1,0 +1,49 @@
+{
+	"landing-title": "Нататкі | Вітаем",
+	"notes-title": "Нататкі | Стварыць",
+	"notfound-title": "Нататкі | 404",
+
+	"nav-logo": "Нататкі",
+
+	"landing-hero_title": "Чыстыя і зручныя ў выкарыстанні нататкі.",
+	"landing-hero_desc-line1": "просты і чысты сайт нататак,",
+	"landing-hero_desc-line2": "які можна выкарыстоўваць для любых патрэб.",
+	"landing-hero-btn": "Стварыць нататкі",
+
+	"landing-nav-link": "Нататкі",
+
+	"notes-add-btn": "Дадаць нататку",
+
+	"modal-title-edit": "Рэдагаваць",
+	"modal-title-add": "Дадаць",
+	"modal-title-note": "нататку",
+
+	"modal-form_title-input--label": "Загаловак",
+	"modal-form_content-input--label": "Змест",
+	"modal-form_tags-input--label": "Тэгі",
+
+	"modal-form_title-input--placeholder": "Загаловак...",
+	"modal-form_contet-input--placeholder": "Змест...",
+	"modal-form_tags-input--placeholder": "Тэгі...",
+
+	"modal-cancel": "Скасаваць",
+	"modal-save": "Захаваць",
+
+	"theme_light": "Светлая",
+	"theme_dark": "Цёмная",
+
+	"empty-state_title": "Нататак пакуль няма",
+	"empty-state_desc": "Стварыце новую нататку, каб пачаць!",
+	"empty-state_btn": "Дадайце першую нататку",
+
+	"modal-close--aria-label": "Закрыць",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "ой, старонка, якую вы шукаеце, недаступная або не існуе!",
+	"not-found-description-line2": "паспрабуйце перазагрузіць старонку або перайсці на галоўную.",
+
+	"not-found-link": "Галоўная старонка",
+
+	"search-bar--placeholder": "Пошук...",
+	"search-bar--not-found": "Па вашым запыце нічога не знойдзена:"
+}

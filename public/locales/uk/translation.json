@@ -1,0 +1,49 @@
+{
+	"landing-title": "Нотатки | Ласкаво просимо",
+	"notes-title": "Нотатки | Створити",
+	"notfound-title": "Нотатки | 404",
+
+	"nav-logo": "Нотатки",
+
+	"landing-hero_title": "Чисті та зручні нотатки.",
+	"landing-hero_desc-line1": "простий і чистий сайт нотаток,",
+	"landing-hero_desc-line2": "який можна використовувати для будь-яких потреб.",
+	"landing-hero-btn": "Створити нотатки",
+
+	"landing-nav-link": "Нотатки",
+
+	"notes-add-btn": "Додати нотатку",
+
+	"modal-title-edit": "Редагувати",
+	"modal-title-add": "Додати",
+	"modal-title-note": "нотатку",
+
+	"modal-form_title-input--label": "Заголовок",
+	"modal-form_content-input--label": "Вміст",
+	"modal-form_tags-input--label": "Теги",
+
+	"modal-form_title-input--placeholder": "Заголовок...",
+	"modal-form_contet-input--placeholder": "Вміст...",
+	"modal-form_tags-input--placeholder": "Теги...",
+
+	"modal-cancel": "Скасувати",
+	"modal-save": "Зберегти",
+
+	"theme_light": "Світла",
+	"theme_dark": "Темна",
+
+	"empty-state_title": "Нотаток ще немає",
+	"empty-state_desc": "Створіть нову нотатку, щоб почати!",
+	"empty-state_btn": "Додайте першу нотатку",
+
+	"modal-close--aria-label": "Закрити",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "ой, сторінка, яку ви шукаєте, недоступна або не існує!",
+	"not-found-description-line2": "спробуйте перезавантажити сторінку або перейти на головну.",
+
+	"not-found-link": "Головна сторінка",
+
+	"search-bar--placeholder": "Пошук...",
+	"search-bar--not-found": "За вашим запитом нічого не знайдено:"
+}

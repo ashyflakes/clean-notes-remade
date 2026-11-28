@@ -1,0 +1,49 @@
+{
+	"landing-title": "Նշումներ | Բարի գալուստ",
+	"notes-title": "Նշումներ | Ստեղծել",
+	"notfound-title": "Նշումներ | 404",
+
+	"nav-logo": "Նշումներ",
+
+	"landing-hero_title": "Մաքուր, հեշտ օգտագործվող նշումներ։",
+	"landing-hero_desc-line1": "պարզ և մաքուր նշումների կայք,",
+	"landing-hero_desc-line2": "որը կարող եք օգտագործել ձեր բոլոր կարիքների համար։",
+	"landing-hero-btn": "Ստեղծել նշումներ",
+
+	"landing-nav-link": "Նշումներ",
+
+	"notes-add-btn": "Ավելացնել նշում",
+
+	"modal-title-edit": "Խմբագրել",
+	"modal-title-add": "Ավելացնել",
+	"modal-title-note": "նշում",
+
+	"modal-form_title-input--label": "Վերնագիր",
+	"modal-form_content-input--label": "Բովանդակություն",
+	"modal-form_tags-input--label": "Պիտակներ",
+
+	"modal-form_title-input--placeholder": "Վերնագիր...",
+	"modal-form_contet-input--placeholder": "Բովանդակություն...",
+	"modal-form_tags-input--placeholder": "Պիտակներ...",
+
+	"modal-cancel": "Չեղարկել",
+	"modal-save": "Պահել",
+
+	"theme_light": "Բաց",
+	"theme_dark": "Մուգ",
+
+	"empty-state_title": "Դեռ նշումներ չկան",
+	"empty-state_desc": "Սկսելու համար ստեղծեք նոր նշում։",
+	"empty-state_btn": "Ավելացրեք ձեր առաջին նշումը",
+
+	"modal-close--aria-label": "Փակել",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "վա՜յ, էջը, որը փնտրում եք, անհասանելի է կամ գոյություն չունի։",
+	"not-found-description-line2": "փորձեք վերաբեռնել էջը կամ անցնել գլխավոր էջ.",
+
+	"not-found-link": "Գլխավոր էջ",
+
+	"search-bar--placeholder": "Որոնել...",
+	"search-bar--not-found": "Ձեր որոնման համար արդյունքներ չեն գտնվել՝"
+}

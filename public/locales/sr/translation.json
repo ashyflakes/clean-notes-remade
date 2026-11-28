@@ -1,0 +1,49 @@
+{
+	"landing-title": "Белешке | Добро дошли",
+	"notes-title": "Белешке | Направи",
+	"notfound-title": "Белешке | 404",
+
+	"nav-logo": "Белешке",
+
+	"landing-hero_title": "Чисте, једноставне за употребу белешке.",
+	"landing-hero_desc-line1": "једноставан и чист сајт за белешке,",
+	"landing-hero_desc-line2": "који можете користити за све своје потребе.",
+	"landing-hero-btn": "Направи белешке",
+
+	"landing-nav-link": "Белешке",
+
+	"notes-add-btn": "Додај белешку",
+
+	"modal-title-edit": "Уреди",
+	"modal-title-add": "Додај",
+	"modal-title-note": "белешку",
+
+	"modal-form_title-input--label": "Наслов",
+	"modal-form_content-input--label": "Садржај",
+	"modal-form_tags-input--label": "Ознаке",
+
+	"modal-form_title-input--placeholder": "Наслов...",
+	"modal-form_contet-input--placeholder": "Садржај...",
+	"modal-form_tags-input--placeholder": "Ознаке...",
+
+	"modal-cancel": "Откажи",
+	"modal-save": "Сачувај",
+
+	"theme_light": "Светла",
+	"theme_dark": "Тамна",
+
+	"empty-state_title": "Још нема бележака",
+	"empty-state_desc": "Направите нову белешку да бисте почели!",
+	"empty-state_btn": "Додајте своју прву белешку",
+
+	"modal-close--aria-label": "Затвори",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "упс, страница коју тражите је недоступна или не постоји!",
+	"not-found-description-line2": "покушајте да поново учитате страницу или пређете на главну страницу.",
+
+	"not-found-link": "Главна страница",
+
+	"search-bar--placeholder": "Претрага...",
+	"search-bar--not-found": "Нема резултата за вашу претрагу:"
+}
